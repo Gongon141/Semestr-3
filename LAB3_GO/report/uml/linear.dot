@@ -1,0 +1,20 @@
+digraph Structures {
+  graph [rankdir=TB, bgcolor="white", nodesep=.22, ranksep=.3, pad=.08];
+  node [shape=record, fontname="DejaVu Sans", fontsize=12, color="#303030"];
+  edge [fontname="DejaVu Sans", fontsize=10];
+  s [label="{Stack|- top: *stackNode\l|+ Push, Pop, Peek\l}"];
+  sn [label="{stackNode|- value: string\l- next: *stackNode\l}"];
+  q [label="{Queue|- first, last: *queueNode\l|+ Push, Pop, Peek\l}"];
+  qn [label="{queueNode|- value: string\l- next: *queueNode\l}"];
+  sl [label="{SinglyList|- head, tail: *singlyNode\l|+ PushFront, PopBack\l}"];
+  sln [label="{singlyNode|- value: string\l- next: *singlyNode\l}"];
+  dl [label="{DoublyList|- head, tail: *doublyNode\l|+ ReverseValues\l}"];
+  dln [label="{doublyNode|- value: string\l- next, previous: *doublyNode\l}"];
+  {rank=same; s; q}
+  {rank=same; sl; dl}
+  s -> sn [dir=both,arrowtail=diamond,arrowhead=none];
+  q -> qn [dir=both,arrowtail=diamond,arrowhead=none];
+  sl -> sln [dir=both,arrowtail=diamond,arrowhead=none];
+  dl -> dln [dir=both,arrowtail=diamond,arrowhead=none];
+  sn -> sl [style=invis]; qn -> dl [style=invis];
+}

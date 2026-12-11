@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "type": "cuckoo_hash",
+  "pairs": [
+    {
+      "key": "один",
+      "value": 1
+    },
+    {
+      "key": "два",
+      "value": 2
+    }
+  ]
+}

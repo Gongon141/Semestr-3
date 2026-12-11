@@ -1,0 +1,87 @@
+array.bin — данные восстановлены
+array.txt — данные восстановлены
+singly_list.bin — данные восстановлены
+singly_list.txt — данные восстановлены
+doubly_list.bin — данные восстановлены
+doubly_list.txt — данные восстановлены
+queue.bin — данные восстановлены
+queue.txt — данные восстановлены
+stack.bin — данные восстановлены
+stack.txt — данные восстановлены
+full_binary_tree.bin — данные восстановлены
+full_binary_tree.txt — данные восстановлены
+chained_hash.bin — данные восстановлены
+chained_hash.txt — данные восстановлены
+cuckoo_hash.bin — данные восстановлены
+cuckoo_hash.txt — данные восстановлены
+array.bin — данные восстановлены
+array.txt — данные восстановлены
+singly_list.bin — данные восстановлены
+singly_list.txt — данные восстановлены
+doubly_list.bin — данные восстановлены
+doubly_list.txt — данные восстановлены
+queue.bin — данные восстановлены
+queue.txt — данные восстановлены
+stack.bin — данные восстановлены
+stack.txt — данные восстановлены
+full_binary_tree.bin — данные восстановлены
+full_binary_tree.txt — данные восстановлены
+chained_hash.bin — данные восстановлены
+chained_hash.txt — данные восстановлены
+cuckoo_hash.bin — данные восстановлены
+cuckoo_hash.txt — данные восстановлены
+Меню: ./lab3
+Команды: ./lab3 --interactive структура
+Структуры: array, slist, dlist, queue, stack, tree, chains, cuckoo
+Демонстрация сохранения: ./lab3 --demo или ./lab3 каталог
+Ошибка: filesystem error: cannot create directories: Not a directory [build/coverage/demo.txt]
+Меню: ./lab3
+Команды: ./lab3 --interactive структура
+Структуры: array, slist, dlist, queue, stack, tree, chains, cuckoo
+Демонстрация сохранения: ./lab3 --demo или ./lab3 каталог
+Выбери структуру
+1. Массив
+2. Односвязный список
+3. Двусвязный список
+4. Очередь
+5. Стек
+6. Дерево
+7. Хеш-таблица с цепочками
+8. Хеш-таблица с кукушкой
+0. Выход
+Номер: Введи число от 0 до 8.
+Номер: Введи help для списка команд или exit для выхода.
+OK
+OK
+B
+Выбери структуру
+1. Массив
+2. Односвязный список
+3. Двусвязный список
+4. Очередь
+5. Стек
+6. Дерево
+7. Хеш-таблица с цепочками
+8. Хеш-таблица с кукушкой
+0. Выход
+Номер: Выбери структуру
+1. Массив
+2. Односвязный список
+3. Двусвязный список
+4. Очередь
+5. Стек
+6. Дерево
+7. Хеш-таблица с цепочками
+8. Хеш-таблица с кукушкой
+0. Выход
+Номер: Меню: ./lab3
+Команды: ./lab3 --interactive структура
+Структуры: array, slist, dlist, queue, stack, tree, chains, cuckoo
+Демонстрация сохранения: ./lab3 --demo или ./lab3 каталог
+OK
+OK
+A
+OK
+A
+OK
+OK

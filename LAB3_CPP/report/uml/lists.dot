@@ -1,0 +1,12 @@
+digraph Lists {
+  graph [rankdir=TB, bgcolor="white", nodesep=0.38, ranksep=0.37, pad=0.12]
+  node [shape=record, fontname="DejaVu Sans", fontsize=12, color="#303030"]
+  edge [fontname="DejaVu Sans", fontsize=10]
+  singly [label="{SinglyList|- head, tail: Node*\l|+ pushFront, pushBack\l+ insertBefore, insertAfter\l+ popFront, popBack\l+ removeBefore, removeAfter, removeValue\l+ contains, get, save, load\l}"]
+  doubly [label="{DoublyList|- head, tail: Node*\l|+ pushFront, pushBack\l+ insertBefore, insertAfter\l+ popFront, popBack\l+ removeBefore, removeAfter, removeValue\l+ contains, get, save, load\l}"]
+  snode [label="{SinglyList::Node| value: string\l next: Node*\l}"]
+  dnode [label="{DoublyList::Node| value: string\l previous, next: Node*\l}"]
+  {rank=same; singly; doubly}
+  singly -> snode [dir=both, arrowtail=diamond, arrowhead=none, label="0..*"]
+  doubly -> dnode [dir=both, arrowtail=diamond, arrowhead=none, label="0..*"]
+}

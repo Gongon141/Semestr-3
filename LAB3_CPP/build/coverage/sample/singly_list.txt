@@ -1,0 +1,7 @@
+LR3-T1
+"SinglyList"
+1
+"A"
+1
+"B"
+0

@@ -1,0 +1,48 @@
+goos: linux
+goarch: amd64
+pkg: lab3/structures
+cpu: 13th Gen Intel(R) Core(TM) i3-1315U
+BenchmarkArrayGet/100-8         	110805208	         0.9691 ns/op	       0 B/op	       0 allocs/op
+BenchmarkArrayGet/100-8         	123867336	         0.9704 ns/op	       0 B/op	       0 allocs/op
+BenchmarkArrayGet/100-8         	119276266	         0.9778 ns/op	       0 B/op	       0 allocs/op
+BenchmarkArrayGet/200-8         	121557738	         1.241 ns/op	       0 B/op	       0 allocs/op
+BenchmarkArrayGet/200-8         	117678956	         1.062 ns/op	       0 B/op	       0 allocs/op
+BenchmarkArrayGet/200-8         	123096138	         1.071 ns/op	       0 B/op	       0 allocs/op
+BenchmarkListFind/singly/100-8  	  831246	       142.0 ns/op	       0 B/op	       0 allocs/op
+BenchmarkListFind/singly/100-8  	  882487	       142.6 ns/op	       0 B/op	       0 allocs/op
+BenchmarkListFind/singly/100-8  	  838844	       142.8 ns/op	       0 B/op	       0 allocs/op
+BenchmarkListFind/doubly/100-8  	  909747	       140.2 ns/op	       0 B/op	       0 allocs/op
+BenchmarkListFind/doubly/100-8  	  809958	       134.0 ns/op	       0 B/op	       0 allocs/op
+BenchmarkListFind/doubly/100-8  	  840751	       132.5 ns/op	       0 B/op	       0 allocs/op
+BenchmarkListFind/singly/10000-8         	    8475	     13986 ns/op	       0 B/op	       0 allocs/op
+BenchmarkListFind/singly/10000-8         	    6834	     17812 ns/op	       0 B/op	       0 allocs/op
+BenchmarkListFind/singly/10000-8         	    8695	     16450 ns/op	       0 B/op	       0 allocs/op
+BenchmarkListFind/doubly/10000-8         	    8683	     18089 ns/op	       0 B/op	       0 allocs/op
+BenchmarkListFind/doubly/10000-8         	    6780	     17268 ns/op	       0 B/op	       0 allocs/op
+BenchmarkListFind/doubly/10000-8         	    6734	     18516 ns/op	       0 B/op	       0 allocs/op
+BenchmarkPushPop/stack-8                 	 5450514	        25.92 ns/op	      24 B/op	       1 allocs/op
+BenchmarkPushPop/stack-8                 	 4696548	        25.03 ns/op	      24 B/op	       1 allocs/op
+BenchmarkPushPop/stack-8                 	 2960812	        37.57 ns/op	      24 B/op	       1 allocs/op
+BenchmarkPushPop/queue-8                 	 2588312	        38.91 ns/op	      24 B/op	       1 allocs/op
+BenchmarkPushPop/queue-8                 	 3999476	        32.47 ns/op	      24 B/op	       1 allocs/op
+BenchmarkPushPop/queue-8                 	 5114526	        23.73 ns/op	      24 B/op	       1 allocs/op
+BenchmarkTreeFind/31-8                   	  781256	       160.9 ns/op	       0 B/op	       0 allocs/op
+BenchmarkTreeFind/31-8                   	  733404	       169.6 ns/op	       0 B/op	       0 allocs/op
+BenchmarkTreeFind/31-8                   	  676490	       166.8 ns/op	       0 B/op	       0 allocs/op
+BenchmarkTreeFind/1023-8                 	   36600	      3211 ns/op	       0 B/op	       0 allocs/op
+BenchmarkTreeFind/1023-8                 	   37068	      3201 ns/op	       0 B/op	       0 allocs/op
+BenchmarkTreeFind/1023-8                 	   37347	      3214 ns/op	       0 B/op	       0 allocs/op
+BenchmarkHashFind/chains/100-8           	26636348	         4.567 ns/op	       0 B/op	       0 allocs/op
+BenchmarkHashFind/chains/100-8           	23726347	         4.678 ns/op	       0 B/op	       0 allocs/op
+BenchmarkHashFind/chains/100-8           	23583364	         4.531 ns/op	       0 B/op	       0 allocs/op
+BenchmarkHashFind/cuckoo/100-8           	11720325	        11.00 ns/op	       0 B/op	       0 allocs/op
+BenchmarkHashFind/cuckoo/100-8           	11245880	        10.49 ns/op	       0 B/op	       0 allocs/op
+BenchmarkHashFind/cuckoo/100-8           	11705804	        10.01 ns/op	       0 B/op	       0 allocs/op
+BenchmarkHashFind/chains/10000-8         	15385926	         8.296 ns/op	       0 B/op	       0 allocs/op
+BenchmarkHashFind/chains/10000-8         	14031949	         8.389 ns/op	       0 B/op	       0 allocs/op
+BenchmarkHashFind/chains/10000-8         	13323481	         8.188 ns/op	       0 B/op	       0 allocs/op
+BenchmarkHashFind/cuckoo/10000-8         	13315350	         8.160 ns/op	       0 B/op	       0 allocs/op
+BenchmarkHashFind/cuckoo/10000-8         	14822713	         8.545 ns/op	       0 B/op	       0 allocs/op
+BenchmarkHashFind/cuckoo/10000-8         	12847910	         8.193 ns/op	       0 B/op	       0 allocs/op
+PASS
+ok  	lab3/structures	7.166s

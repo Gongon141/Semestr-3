@@ -1,0 +1,23 @@
+------------------------------------------------------------------------------
+                           GCC Code Coverage Report
+Directory: .
+------------------------------------------------------------------------------
+File                                       Lines    Exec  Cover   Missing
+------------------------------------------------------------------------------
+console/Console.cpp                          226     225    99%   231
+main.cpp                                      94      93    98%   40
+storage/Serialization.cpp                    108     101    93%   47-48,113,125,143,151,181
+structures/Array.cpp                          58      58   100%
+structures/CuckooHash.cpp                    113     107    94%   133,140-141,143,154-155
+structures/CuckooHash.h                        9       9   100%
+structures/DoublyList.cpp                    136     136   100%
+structures/FullBinaryTree.cpp                129     123    95%   56,69,72-73,75,211
+structures/HashKey.h                          10      10   100%
+structures/HashList.h                         23      23   100%
+structures/HashTable.h                        85      85   100%
+structures/Queue.cpp                          56      56   100%
+structures/SinglyList.cpp                    162     162   100%
+structures/Stack.cpp                          53      53   100%
+------------------------------------------------------------------------------
+TOTAL                                       1262    1241    98%
+------------------------------------------------------------------------------

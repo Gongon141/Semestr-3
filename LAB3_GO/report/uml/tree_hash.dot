@@ -1,0 +1,17 @@
+digraph Structures {
+  graph [rankdir=TB, bgcolor="white", nodesep=.22, ranksep=.34, pad=.1];
+  node [shape=record, fontname="DejaVu Sans", fontsize=12, color="#303030"];
+  a [label="{Array|- data: [200]string\l- size: int\l|+ Get, Set, Insert, Remove\l}"];
+  t [label="{FullBinaryTree|- root: *treeNode\l|+ Insert, AddChildren, IsFull\l}"];
+  tn [label="{treeNode|- value: string\l- left, right: *treeNode\l}"];
+  h [label="{ChainedHash|- buckets: []*hashNode\l- count: int\l|+ Get, Set, Remove\l}"];
+  hn [label="{hashNode|- entry: pair\l- next: *hashNode\l}"];
+  c [label="{CuckooHash|- left, right: []*cuckooEntry\l- leftSeed, rightSeed: uint64\l|+ Get, Set, Remove\l}"];
+  cn [label="{cuckooEntry|- key: string\l- value: int\l}"];
+  {rank=same; a; t} 
+  {rank=same; h; c}
+  t -> tn [dir=both,arrowtail=diamond,arrowhead=none];
+  h -> hn [dir=both,arrowtail=diamond,arrowhead=none];
+  c -> cn [dir=both,arrowtail=diamond,arrowhead=none];
+  tn -> c [style=invis]; a -> h [style=invis,minlen=2];
+}

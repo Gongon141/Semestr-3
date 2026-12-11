@@ -1,0 +1,13 @@
+digraph Linear {
+  graph [rankdir=TB, bgcolor="white", nodesep=0.32, ranksep=0.40, pad=0.12]
+  node [shape=record, fontname="DejaVu Sans", fontsize=12, color="#303030"]
+  edge [fontname="DejaVu Sans", fontsize=10]
+  array [label="{Array|- data: string[200]\l- size: int\l|+ pushBack, insert, remove\l+ set, get, getSize\l+ save, load\l}"]
+  queue [label="{Queue|- first: Node*\l- last: Node*\l|+ push, pop, peek\l+ save, load\l}"]
+  stack [label="{Stack|- top: Node*\l|+ push, pop, peek\l+ save, load\l}"]
+  qnode [label="{Queue::Node| value: string\l next: Node*\l}"]
+  snode [label="{Stack::Node| value: string\l next: Node*\l}"]
+  {rank=same; array; queue; stack}
+  queue -> qnode [dir=both, arrowtail=diamond, arrowhead=none, label="0..*"]
+  stack -> snode [dir=both, arrowtail=diamond, arrowhead=none, label="0..*"]
+}

@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "type": "chained_hash",
+  "pairs": [
+    {
+      "key": "два",
+      "value": 2
+    },
+    {
+      "key": "один",
+      "value": 1
+    }
+  ]
+}

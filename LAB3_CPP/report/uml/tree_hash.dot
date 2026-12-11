@@ -1,0 +1,15 @@
+digraph TreeHash {
+  graph [rankdir=TB, bgcolor="white", nodesep=0.30, ranksep=0.34, pad=0.12]
+  node [shape=record, fontname="DejaVu Sans", fontsize=12, color="#303030"]
+  edge [fontname="DejaVu Sans", fontsize=10]
+  tree [label="{FullBinaryTree|- root: Node*\l|+ insert, addChildren\l+ remove, contains, isFull\l+ save, load\l}"]
+  tnode [label="{FullBinaryTree::Node| value: string\l left, right: Node*\l}"]
+  chains [label="{ChainedHash\<Value\>|- buckets: HashList\<Entry\>[]\l- capacity, count: size_t\l|+ set, get, remove\l+ size, save, load\l}"]
+  chain [label="{HashList\<Entry\>|- head: Node*\l|+ firstNode, attachFront\l+ detachAfter\l}"]
+  cuckoo [label="{CuckooHash|- left, right: Entry[]\l- leftSeed, rightSeed: uint64_t\l|+ set, get, remove\l+ size, save, load\l}"]
+  entry [label="{CuckooHash::Entry| key: string\l value: int\l occupied: bool\l}"]
+  {rank=same; tree; chains; cuckoo}
+  tree -> tnode [dir=both, arrowtail=diamond, arrowhead=none, label="0..*"]
+  chains -> chain [dir=both, arrowtail=diamond, arrowhead=none, label="1..*"]
+  cuckoo -> entry [dir=both, arrowtail=diamond, arrowhead=none, label="2 × capacity"]
+}
