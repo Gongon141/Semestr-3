@@ -2,6 +2,7 @@ GO ?= go
 # Проект собирается и в распакованной папке без метаданных Git.
 export GOFLAGS += -buildvcs=false
 BENCHTIME ?= 100ms
+PREPARED_BENCHTIME ?= 256x
 COVERAGE_HTML = report/coverage.html
 
 .PHONY: all run test lint coverage benchmark clean
@@ -33,7 +34,10 @@ coverage:
 
 benchmark:
 	@mkdir -p report
-	$(GO) test -run='^$$' -bench=. -benchmem -count=3 -benchtime=$(BENCHTIME) ./structures > report/benchmark.txt
+	# Замеры без отдельной подготовки каждого объекта.
+	$(GO) test -run='^$$' -bench='^Benchmark(ArrayGet|ListFind|PushPop|TreeFind|HashFind|ArrayRead|ListRead|StackQueueRead|TreeRead|HashConstructors|HashRead)$$' -benchmem -count=3 -benchtime=$(BENCHTIME) ./structures > report/benchmark.txt
+	# Для остальных замеров на каждый вызов нужен новый образец.
+	$(GO) test -run='^$$' -bench='^BenchmarkPrepared' -benchmem -count=3 -benchtime=$(PREPARED_BENCHTIME) ./structures >> report/benchmark.txt
 	@cat report/benchmark.txt
 
 clean:
